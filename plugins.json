@@ -1,0 +1,35 @@
+{
+        "iconUrl": "https://raw.githubusercontent.com/GH2K18/CStream/refs/heads/main/icons/StreamPlay.png",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/GH2K18/CStream",
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "GH2K18"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "internalName": "StreamPlay (Mod-Ads)",
+        "description": "StreamPlay (Mod-Ads)",
+        "url": "https://raw.githubusercontent.com/GH2K18/CStream/main/StreamPlay_mod-ads.cs3",
+        "name": "StreamPlay (Mod-Ads)"
+    },
+	{
+        "iconUrl": "https://raw.githubusercontent.com/GH2K18/CStream/refs/heads/main/icons/CNCVerse.jpg",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/GH2K18/CStream",
+        "status": 1,
+        "authors": [
+            "GH2K18"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "internalName": "CNCVerse (Mod-Ads)",
+        "description": "Netflix, PrimeVideo, JioHotstar (Hotstar, Disney, Paramount, HBO, Peacock)",
+        "url": "https://raw.githubusercontent.com/GH2K18/CStream/main/CNCVerse_mod-ads.cs3",
+        "name": "CNCVerse (Mod-Ads)"
+  }
