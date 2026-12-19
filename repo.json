@@ -1,0 +1,9 @@
+{
+    "name": "Repo",
+    "iconUrl": "https://raw.githubusercontent.com/GH2K18/CStream/refs/heads/main/icons/clouds.png", 
+    "description": "StreamPlay CNCVerse, CineStream",
+    "manifestVersion": 1,
+    "pluginLists": [
+      "https://raw.githubusercontent.com/GH2K18/CStreamRepo/main/plugins.json"
+    ]
+  }
