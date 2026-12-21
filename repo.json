@@ -4,6 +4,6 @@
     "description": "StreamPlay CNCVerse, CineStream",
     "manifestVersion": 1,
     "pluginLists": [
-      "https://raw.githubusercontent.com/GH2K18/CStreamRepo/main/plugins.json"
+      "https://raw.githubusercontent.com/GH2K18/CStream/main/plugins.json"
     ]
   }
