@@ -34,7 +34,7 @@
         "url": "https://raw.githubusercontent.com/GH2K18/CStream/main/CNCVerse_mod-ads.cs3",
         "name": "CNCVerse (Mod-Ads)"
 	}, 
-{
+    {
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
         "status": 2,
         "version": 0,
@@ -51,5 +51,5 @@
         ],
         "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/Ultima.jpg",
         "apiVersion": 1
-    }
+	}
 ] 
