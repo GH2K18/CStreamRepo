@@ -1,4 +1,5 @@
-{
+[
+	{
         "iconUrl": "https://raw.githubusercontent.com/GH2K18/CStream/refs/heads/main/icons/StreamPlay.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/GH2K18/CStream",
@@ -32,4 +33,23 @@
         "description": "Netflix, PrimeVideo, JioHotstar (Hotstar, Disney, Paramount, HBO, Peacock)",
         "url": "https://raw.githubusercontent.com/GH2K18/CStream/main/CNCVerse_mod-ads.cs3",
         "name": "CNCVerse (Mod-Ads)"
-  }
+	}, 
+{
+        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/Ultima.cs3",
+        "status": 2,
+        "version": 0,
+        "name": "Ultima (Live)",
+        "internalName": "Ultima (Live)",
+        "authors": [
+            "RowdyRushya,Phisher98"
+        ],
+        "description": "The ultimate All-in-One home screen to access all of your extensions at one place (You need to select/deselect sections in Ultima's settings to load other extensions on home screen)", 
+        "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+        "language": "en",
+        "tvTypes": [
+            "All"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/Ultima.jpg",
+        "apiVersion": 1
+    }
+] 
